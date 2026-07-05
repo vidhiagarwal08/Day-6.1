@@ -1,0 +1,147 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    width:100%;
+    max-width:420px;
+    padding:35px;
+    text-align:center;
+    background:rgba(20,20,20,.92);
+    border:2px solid #8a2be2;
+    border-radius:25px;
+    box-shadow:0 0 25px rgba(138,43,226,.7);
+    backdrop-filter:blur(10px);
+    animation:fade .8s ease;
+    z-index:2;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    color:#d7b3ff;
+    font-size:32px;
+    text-shadow:0 0 15px #8a2be2;
+}
+
+.subtitle{
+    margin:20px 0;
+    color:#ddd;
+    line-height:1.8;
+}
+
+button{
+    padding:14px 28px;
+    border:none;
+    border-radius:40px;
+    background:#8a2be2;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+    box-shadow:0 0 20px #8a2be2;
+}
+
+button:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 35px #bb86fc;
+}
+
+/* Animated Stars */
+.stars{
+    position:fixed;
+    inset:0;
+    background-image:
+    radial-gradient(white 1px,transparent 1px),
+    radial-gradient(#bb86fc 1px,transparent 1px);
+    background-size:70px 70px,130px 130px;
+    opacity:.35;
+    animation:moveStars 25s linear infinite;
+}
+
+@keyframes moveStars{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(120px);
+    }
+}
+/* Floating Hearts */
+
+@keyframes floatHeart{
+
+0%{
+transform:translateY(0) scale(.8);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh) scale(1.5);
+opacity:0;
+}
+
+}
+
+/* Confetti */
+
+@keyframes confettiFall{
+
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:1;
+}
+
+100%{
+transform:translateY(110vh) rotate(720deg);
+opacity:0;
+}
+
+}
+
+/* Shooting Star */
+
+@keyframes shootStar{
+
+0%{
+transform:translate(0,0);
+opacity:1;
+}
+
+100%{
+transform:translate(120vw,40vh);
+opacity:0;
+}
+
+}
+
